@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BuildForge — Premium Construction</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav class="navbar navbar-expand-lg" id="navbar">
+  <div class="container">
+    <a href="#hero" class="nav-brand">Build<span>Forge</span></a>
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#navMenu"
+      aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <div class="nav-menu ms-auto">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="ncta">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grid"></div>
+
+  <div class="container hero-content">
+    <div class="row">
+      <div class="col-xl-8 col-lg-10">
+        <p class="label mb-4" id="hEye" style="opacity:0">Trusted Since 2004 · Licensed &amp; Insured</p>
+        <h1 class="hero-title mb-4" id="hTitle" style="opacity:0">
+          <span class="line"><span class="inner">We Build</span></span>
+          <span class="line"><span class="inner gold">Dreams</span></span>
+          <span class="line"><span class="inner stroke">Into Reality.</span></span>
+        </h1>
+        <p class="hero-sub mb-5" id="hSub" style="opacity:0">
+          Premium construction, renovation &amp; design services crafted with precision and two decades of excellence.
+        </p>
+        <div class="d-flex flex-wrap gap-3" id="hCta" style="opacity:0">
+          <a href="#contact" class="btn-forge">Get Free Quote <i class="fas fa-arrow-right arr"></i></a>
+          <a href="#services" class="btn-ghost">Our Services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stat-rail" id="hStats" style="opacity:0">
+    <div class="stat-pill"><div class="num">850+</div><div class="lbl">Projects Done</div></div>
+    <div class="stat-pill"><div class="num">20+</div><div class="lbl">Years Active</div></div>
+    <div class="stat-pill"><div class="num">98%</div><div class="lbl">Satisfaction</div></div>
+  </div>
+
+  <div class="scroll-cue" id="hScroll" style="opacity:0">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+  <div class="hero-cut"></div>
+</section>
+
+<!-- ══════════════════ SERVICES ══════════════════ -->
+<section id="services" class="section-pad">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 rv">
+        <p class="label">What We Do</p>
+        <div class="accent-bar"></div>
+        <h2 class="disp" style="font-size:clamp(2.4rem,5vw,4.2rem)">Our Core <span style="color:var(--accent)">Services</span></h2>
+      </div>
+      <div class="col-lg-6 text-lg-end mt-3 mt-lg-0 rv">
+        <a href="#contact" class="btn-ghost">Request a Service <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-home"></i></div>
+          <h5>Residential Construction</h5>
+          <p>Custom homes built from the ground up — reflecting your lifestyle with craftsmanship that lasts generations.</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-building"></i></div>
+          <h5>Commercial Projects</h5>
+          <p>Office complexes, retail spaces and industrial facilities — delivered on schedule and within budget.</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-tools"></i></div>
+          <h5>Renovation &amp; Remodeling</h5>
+          <p>We breathe new life into existing spaces — kitchens, bathrooms, full exteriors and everything between.</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h5>Architecture &amp; Design</h5>
+          <p>Creative plans that balance form, function, and structural integrity from concept to final blueprint.</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-road"></i></div>
+          <h5>Civil &amp; Infrastructure</h5>
+          <p>Roads, drainage systems, bridges and public utilities engineered to withstand time and the elements.</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="svc-card">
+          <div class="svc-icon"><i class="fas fa-leaf"></i></div>
+          <h5>Landscaping &amp; Exterior</h5>
+          <p>Driveways, gardens and outdoor living areas — perfecting every inch of your property inside and out.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ ABOUT ══════════════════ -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 rvl">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Our Team at Work"/>
+          <div class="about-badge"><div class="big">20+</div><div class="sm">Years of<br/>Excellence</div></div>
+        </div>
+      </div>
+      <div class="col-lg-7 rvr">
+        <p class="label">About BuildForge</p>
+        <div class="accent-bar"></div>
+        <h2 class="disp mb-4" style="font-size:clamp(2.2rem,5vw,4rem)">Built on Trust,<br/><span style="color:var(--accent)">Driven by Quality</span></h2>
+        <p style="color:var(--muted);line-height:1.9;font-size:.92rem;margin-bottom:1.2rem;">
+          Founded in 2004, BuildForge has grown from a small residential contractor into one of the region's most respected construction firms. We combine traditional craftsmanship with modern engineering to deliver results that exceed expectations at every milestone.
+        </p>
+        <p style="color:var(--muted);line-height:1.9;font-size:.92rem;margin-bottom:2.5rem;">
+          Every project is approached with meticulous attention to detail. We don't just build structures — we create lasting legacies.
+        </p>
+        <div class="stat-grid mb-4">
+          <div class="stat-box"><div class="stat-num">850+</div><div class="stat-lbl">Projects Completed</div></div>
+          <div class="stat-box"><div class="stat-num">240+</div><div class="stat-lbl">Happy Clients</div></div>
+          <div class="stat-box"><div class="stat-num">18</div><div class="stat-lbl">Industry Awards</div></div>
+          <div class="stat-box"><div class="stat-num">98%</div><div class="stat-lbl">Satisfaction Rate</div></div>
+        </div>
+        <a href="#contact" class="btn-forge">Start Your Project <i class="fas fa-arrow-right arr"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PROJECTS ══════════════════ -->
+<section id="projects" class="section-pad">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-7 rv">
+        <p class="label">Portfolio</p>
+        <div class="accent-bar"></div>
+        <h2 class="disp" style="font-size:clamp(2.4rem,5vw,4.2rem)">Featured <span style="color:var(--accent)">Projects</span></h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-8 rv">
+        <div class="proj-card">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1000&q=80" alt="Meridian Tower" style="height:420px"/>
+          <div class="proj-info">
+            <span class="proj-cat">Commercial</span>
+            <div class="proj-name">Meridian Office Tower</div>
+            <div class="proj-arrow">View Project <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 rv">
+        <div class="d-flex flex-column gap-4 h-100">
+          <div class="proj-card flex-grow-1">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80" alt="Sunset Villa" style="height:196px"/>
+            <div class="proj-info">
+              <span class="proj-cat">Residential</span>
+              <div class="proj-name">Sunset Villa</div>
+              <div class="proj-arrow">View Project <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="proj-card flex-grow-1">
+            <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80" alt="Urban Loft" style="height:196px"/>
+            <div class="proj-info">
+              <span class="proj-cat">Renovation</span>
+              <div class="proj-name">Urban Loft Reno</div>
+              <div class="proj-arrow">View Project <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CTA BAND ══════════════════ -->
+<section id="cta">
+  <div class="container position-relative" style="z-index:1">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7 rv">
+        <h2 class="cta-title">Ready to Build<br/>Something Great?</h2>
+        <p class="cta-sub">Free consultation — no obligations, no pressure.</p>
+      </div>
+      <div class="col-lg-5 text-lg-end rv">
+        <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+          <a href="#contact" class="btn-dark">Get Free Quote <i class="fas fa-arrow-right arr"></i></a>
+          <a href="tel:+2341234567" class="btn-ghost" style="border-color:rgba(0,0,0,.3);color:#000;">
+            <i class="fas fa-phone-alt"></i> Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 rv">
+      <p class="label justify-content-center">Testimonials</p>
+      <div class="accent-bar mx-auto"></div>
+      <h2 class="disp" style="font-size:clamp(2.4rem,5vw,4.2rem)">What Our <span style="color:var(--accent)">Clients Say</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">BuildForge completely transformed our office renovation. On time, transparent with costs, and the quality exceeded everything we expected.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=11" class="testi-av" alt="Michael Adeyemi"/>
+            <div><div class="testi-name">Michael Adeyemi</div><div class="testi-role">CEO, Adeyemi &amp; Partners</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">Our custom home project was handled with incredible care and expertise. They brought creative solutions to every challenge — deeply proud of the result.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=5" class="testi-av" alt="Fatima Okafor"/>
+            <div><div class="testi-name">Fatima Okafor</div><div class="testi-role">Homeowner, Abuja</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 rv">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">From site visit to final handover, the professionalism was second to none. Our warehouse was delivered three weeks ahead of schedule.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=32" class="testi-av" alt="Chukwuemeka Eze"/>
+            <div><div class="testi-name">Chukwuemeka Eze</div><div class="testi-role">MD, Eze Logistics Ltd</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CONTACT ══════════════════ -->
+<section id="contact" class="section-pad">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-7 rv">
+        <p class="label">Get In Touch</p>
+        <div class="accent-bar"></div>
+        <h2 class="disp mb-5" style="font-size:clamp(2.2rem,5vw,4rem)">Get a <span style="color:var(--accent)">Free Quote</span></h2>
+        <div class="contact-box">
+          <form id="cForm">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="flbl">Full Name *</label>
+                <input type="text" class="finp" id="cName" placeholder="Emeka Johnson" required/>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Email *</label>
+                <input type="email" class="finp" id="cEmail" placeholder="you@example.com" required/>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Phone</label>
+                <input type="tel" class="finp" placeholder="+234 800 000 0000"/>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Service Needed *</label>
+                <select class="finp" id="cSvc" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Residential Construction</option>
+                  <option>Commercial Project</option>
+                  <option>Renovation &amp; Remodeling</option>
+                  <option>Architecture &amp; Design</option>
+                  <option>Civil &amp; Infrastructure</option>
+                  <option>Other / Not Sure</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="flbl">Message *</label>
+                <textarea class="finp" id="cMsg" rows="5" maxlength="600" placeholder="Tell us about your project..." required></textarea>
+                <div style="text-align:right;font-size:.68rem;color:var(--muted);margin-top:.3rem"><span id="cCt">0</span>/600</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-forge w-100 justify-content-center" id="cBtn">
+                  Send Message <i class="fas fa-arrow-right arr" id="cIco"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+          <div class="form-ok" id="formOk">
+            <div class="ok-ico"><i class="fas fa-check"></i></div>
+            <h4 class="disp" style="font-size:2rem;margin-bottom:.5rem">Message Sent!</h4>
+            <p style="color:var(--muted);font-size:.88rem">We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 rvr">
+        <p class="label">Contact Info</p>
+        <div class="accent-bar"></div>
+        <h2 class="disp mb-4" style="font-size:clamp(2rem,4vw,3.5rem)">How to <span style="color:var(--accent)">Reach Us</span></h2>
+        <p style="color:var(--muted);line-height:1.85;font-size:.88rem;margin-bottom:2rem">Our team is ready from project concept to final handover. Reach us through any channel.</p>
+        <div class="info-row">
+          <div class="info-ico"><i class="fas fa-map-marker-alt"></i></div>
+          <div><div class="info-lbl">Address</div><div class="info-val">14 Construction Avenue, Victoria Island<br/>Lagos, Nigeria</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-ico"><i class="fas fa-phone-alt"></i></div>
+          <div><div class="info-lbl">Phone</div><div class="info-val">+234 (0) 812 345 6789<br/>+234 (0) 701 234 5678</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-ico"><i class="fas fa-envelope"></i></div>
+          <div><div class="info-lbl">Email</div><div class="info-val">hello@buildforge.com<br/>projects@buildforge.com</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-ico"><i class="fas fa-clock"></i></div>
+          <div><div class="info-lbl">Hours</div><div class="info-val">Mon–Fri: 8am – 6pm<br/>Saturday: 9am – 3pm</div></div>
+        </div>
+        <div class="socials mt-3">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="foot-logo">Build<span>Forge</span></div>
+        <p class="foot-tagline">Building excellence into every structure since 2004.</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <div class="foot-head">Navigate</div>
+        <ul class="foot-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-6">
+        <div class="foot-head">Services</div>
+        <ul class="foot-links">
+          <li><a href="#services">Residential</a></li>
+          <li><a href="#services">Commercial</a></li>
+          <li><a href="#services">Renovation</a></li>
+          <li><a href="#services">Architecture</a></li>
+          <li><a href="#services">Civil Works</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="foot-head">Contact</div>
+        <p style="color:var(--muted);font-size:.84rem;line-height:1.8">
+          14 Construction Avenue<br/>Victoria Island, Lagos<br/>
+          +234 (0) 812 345 6789<br/>hello@buildforge.com
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2024 BuildForge Construction. All Rights Reserved.</p>
+      <p>Crafted with precision &amp; passion.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════ SCRIPTS ══════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
